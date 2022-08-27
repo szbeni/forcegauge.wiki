@@ -2,6 +2,12 @@ Welcome to the forcegauge wiki!
 
 The forcegauge device has a small 128x64 pixel OLED screen, 3 push buttons and a micro usb charging port.
 
+# Android app
+## Google play store
+https://play.google.com/store/apps/details?id=com.github.szbeni.forcegauge
+
+## To-do Documentation
+
 # Generic info about the device
 * To switch on the device long press the middle button. Use the left and right button to navigate between screens.
 
@@ -57,13 +63,6 @@ Once the WiFi name & password are configured we can disconnect our device from t
 
 We can see if the device is connected to some network under the WiFi info on it's screen. Once the forcegauge is connected you will see it under the WiFi info screen.
 If our phone/computer is connected to the same network as our forcegauge we can simply use our forcegauge via the app or via a web browser with the following address: http://xxx.xxx.xxx.xxx where xxx.xxx.xxx.xxx is the IP address of the device, which is displayed on the WiFi Info screen (For example: http://192.168.1.102).
-
-
-# Android app
-## Google play store
-https://play.google.com/store/apps/details?id=com.github.szbeni.forcegauge
-
-## To-do Documentation
 
 # Web app
 Todo

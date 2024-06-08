@@ -25,7 +25,7 @@ Can switch on/off connectivity settings and the buzzer. Firmware version number.
 * Buzzer: O/X - Device is making sounds during Tabata and button presses.
 * Wifi Ap: The device comes up as a WiFi Device
 * Smart Config: allowed Esp32's special protocol (Android app: https://play.google.com/store/apps/details?id=com.khoazero123.iot_esptouch_demo) to setup WiFi on the device. 
-
+* Bluetooth: When enable WIFI is disable and the device can be connected to Tindeq Progressor compatible apps. Device needs switch off and on when this option is changed.
 
 Buttons:
 * Middle short press: select next menu entry
